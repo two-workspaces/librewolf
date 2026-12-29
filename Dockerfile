@@ -1,4 +1,4 @@
-FROM linuxserver/librewolf:162.0.1-1-ls215
+FROM linuxserver/librewolf:162.0.1-1-ls217
 
 # MAX_RES capped the Xvfb screen on older X11 bases; this Wayland base ignores it.
 # 15-small-plan-resolution locks the desktop at 1920x1080 instead: on every plan, since
